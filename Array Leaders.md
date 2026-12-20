@@ -32,98 +32,11 @@ arr[] = [10, 4, 2, 4, 1]
 - **Expected Time Complexity:** O(n)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (4)
+### Accepted Solutions 
 
-#### Solution 1 (C++)
+#### Solution (C++)
 
 - **Submitted:** 2026-12-20 12:56:40
-- **Status:** Correct
-- **Marks:** 0
-
-```cpp
-class Solution {
-  public:
-    vector<int> leaders(vector<int>& arr) {
-        vector<int> result;
-        int n = arr.size();
-        int maxRight = -1;
-
-        // Traverse from right to left
-        for (int i = n - 1; i >= 0; i--) {
-            if (arr[i] >= maxRight) {
-                result.push_back(arr[i]);
-                maxRight = arr[i];
-            }
-        }
-
-        // Reverse to maintain the original relative order
-        reverse(result.begin(), result.end());
-        return result;
-    }
-};
-```
-
-#### Solution 2 (C++)
-
-- **Submitted:** 2026-12-20 12:53:23
-- **Status:** Correct
-- **Marks:** 0
-
-```cpp
-class Solution {
-  public:
-    vector<int> leaders(vector<int>& arr) {
-        vector<int> result;
-        int n = arr.size();
-        int maxRight = -1;
-
-        // Traverse from right to left
-        for (int i = n - 1; i >= 0; i--) {
-            if (arr[i] >= maxRight) {
-                result.push_back(arr[i]);
-                maxRight = arr[i];
-            }
-        }
-
-        // Reverse to maintain the original relative order
-        reverse(result.begin(), result.end());
-        return result;
-    }
-};
-```
-
-#### Solution 3 (C++)
-
-- **Submitted:** 2026-12-20 12:50:50
-- **Status:** Correct
-- **Marks:** 0
-
-```cpp
-class Solution {
-  public:
-    vector<int> leaders(vector<int>& arr) {
-        vector<int> result;
-        int n = arr.size();
-        int maxRight = -1;
-
-        // Traverse from right to left
-        for (int i = n - 1; i >= 0; i--) {
-            if (arr[i] >= maxRight) {
-                result.push_back(arr[i]);
-                maxRight = arr[i];
-            }
-        }
-
-        // Reverse to maintain the original relative order
-        reverse(result.begin(), result.end());
-        return result;
-    }
-};
-```
-
-#### Solution 4 (C++)
-
-- **Submitted:** 2026-12-20 12:48:46
 - **Status:** Correct
 - **Marks:** 2
 
@@ -149,5 +62,4 @@ class Solution {
     }
 };
 ```
-
 *Generated on: 12/20/2026, 1:09:22 PM*
