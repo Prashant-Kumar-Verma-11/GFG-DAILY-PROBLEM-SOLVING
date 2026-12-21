@@ -27,7 +27,7 @@ The problem can be found at the following link: [Question Link](https://www.geek
 
 - **Submitted:** 2026-12-21 15:46:54
 - **Status:** Correct
-- **Marks:** 0
+- **Marks:** 2
 
 ```cpp
 class Solution {
@@ -46,40 +46,6 @@ class Solution {
         }
 
         return secondLargest;
-    }
-};
-```
-
-#### Solution 2 (C++)
-
-- **Submitted:** 2025-08-21 23:21:38
-- **Status:** Correct
-- **Marks:** 2
-
-```cpp
-class Solution {
-  public:
-    int getSecondLargest(vector<int> &arr) {
-        // code here
-         int n = arr.size();
-
-    if (n < 2) return -1; // Not enough elements
-
-    int largest = INT_MIN;
-    int secondLargest = INT_MIN;
-
-    for (int num : arr) {
-        if (num > largest) {
-            secondLargest = largest;
-            largest = num;
-        }
-        else if (num > secondLargest && num < largest) {
-            secondLargest = num;
-        }
-    }
-
-    // If secondLargest wasn't updated, return -1
-    return (secondLargest == INT_MIN) ? -1 : secondLargest;
     }
 };
 ```
