@@ -1,6 +1,6 @@
 ## 01. Rotate Array by One
 
-The problem can be found at the following link: [Question Link](https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1?source=explore)
+The problem can be found at the following link: [Question Link](https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1)
 
 ### Problem Description
 
@@ -45,4 +45,4 @@ class Solution {
 };
 ```
 
-*Generated on: 12/22/2026, 8:16:21 PM*
+*Generated on: 12/22/2026, 10:24:52 PM*
